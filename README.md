@@ -1,2 +1,3 @@
 # image-segmenter
-Segment microscopy images into object masks with a configurable threshold.
+
+Segment microscopy images into object masks.
