@@ -6,7 +6,7 @@
   "identifier": "https://github.com/Anas-Elhounsri/image-segmenter",
   "codeRepository": "https://github.com/Anas-Elhounsri/image-segmenter",
   "readme": "https://github.com/Anas-Elhounsri/image-segmenter/blob/main/README.md",
-  "license": "GPL",
+  "license": "GPL-3.0-only",
   "version": "0.9.0",
   "programmingLanguage": {
     "@type": "ComputerLanguage",
